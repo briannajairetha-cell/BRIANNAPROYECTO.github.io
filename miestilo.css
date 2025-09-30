@@ -1,0 +1,54 @@
+header{
+    background-color:rgba(128, 0, 128, 0.568);
+    padding: 1%; 
+    text-align: center;
+    border-top: 10px solid purple;
+    border-bottom: 10px solid purple;
+    color: rgb(0, 0, 0);
+}
+.imagen-inline{
+    width:70px;
+    height:auto;  
+    float: right;
+   display:inline;
+   margin-right: 10px;
+   margin-top:5px;
+}
+.navbar ul{
+   background-color:rgba(128, 0, 128, 0.507);
+   list-style: none;
+   display: flex;
+   justify-content:center;
+   padding: 0;
+   margin:0;
+}
+.btn-nav{
+    background-color:rgba(128, 0, 128, 0.507);
+    color:rgb(0, 0, 0);
+    border:1px  rgb(143, 5, 143);
+    padding:10px 30px;
+    margin:50px;
+    font-size: 14px;
+    cursor: pointer;
+}
+.btn-nav:hover{
+    background-color:rgb(129, 7, 160);
+}
+
+.contenedor{
+    display:flex;
+    width:100vw;}
+
+.articulo{
+    background-color:rgba(238, 187, 238, 0.356);
+    flex:3;
+    padding:20px;}
+
+.pie{
+    background-color:rgba(19, 11, 1, 0.651);}
+
+.propaganda{
+    background-color:rgb(78, 1, 78);
+    flex:1;
+    padding:20px;}
+    body{margin:0;}
